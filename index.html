@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#090a09">
-<title>BSBV | The Survival Zone</title>
+<title id="page-title">BSBV | DayZ Survival Zone</title>
+<meta id="page-description" name="description" content="Survive, scavenge, build and fight with the BSBV DayZ Xbox community.">
 <style>
 :root{--red:#b51e22;--rust:#77332a;--khaki:#aaa58b;--bone:#dedbcf;--black:#090a09;--panel:#151714;--edge:#45463c}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#090a09;color:var(--bone);font-family:'Barlow Condensed',Arial,sans-serif}
@@ -23,7 +24,7 @@ h1{font:italic 900 clamp(85px,15vw,175px)/.95 'Black Ops One';letter-spacing:-6p
 .hero-cta{margin-top:27px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.hero-cta .join{padding:15px 26px;font-size:17px}.ghost{padding:14px 21px;border:1px solid #9c9b8a;background:#090a09b5;font:14px 'Share Tech Mono';letter-spacing:1px}
 .readout{position:absolute;z-index:3;bottom:25px;left:25px;text-align:left;font:11px/1.7 'Share Tech Mono';color:#b7b5a7;text-shadow:1px 2px #000}.readout strong{color:#e03a35}.readout.right{left:auto;right:25px;text-align:right}
 .tape{height:29px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:repeating-linear-gradient(135deg,#171813 0 14px,#9a792b 14px 28px);color:#0a0a08;font:900 12px 'Share Tech Mono';letter-spacing:3px;text-shadow:0 1px #b4a05f}
-section{padding:58px 0 10px}.heading{display:flex;align-items:center;justify-content:center;gap:17px;margin-bottom:26px}.heading:before,.heading:after{content:"";width:70px;height:1px;background:#888574}.heading h2{font:900 35px 'Black Ops One';margin:0;letter-spacing:1px;text-align:center}.heading span{color:#b51e22}
+section{padding:58px 0 10px}.heading{display:flex;align-items:center;justify-content:center;gap:17px;margin-bottom:26px}.heading:before,.heading:after{content:"";width:70px;height:1px;background:#888574}.heading h2{font:900 35px 'Black Ops One';margin:0;letter-spacing:1px;text-align:center}.heading h2 span:not(.heading-main){color:#b51e22}
 .intro{max-width:740px;text-align:center;margin:0 auto 26px;color:#b9b8ad;font:17px/1.5 'Barlow Condensed'}
 .servergrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.server{background:linear-gradient(135deg,#20221d,#10120f);border:1px solid #575447;min-height:170px;padding:17px;position:relative;box-shadow:inset 0 0 28px #000,4px 5px 0 #050605}.server:before{content:"";position:absolute;top:0;left:0;width:4px;height:100%;background:#a51b20}.serial{font:11px 'Share Tech Mono';color:#a7a28d;letter-spacing:2px}.server h3{font:900 24px 'Barlow Condensed';margin:12px 0 4px;color:#eee9db}.server p{font-size:14px;color:#aaa99d;margin:0 0 12px}.tag{display:inline-block;padding:4px 7px;border:1px solid #716c58;color:#d1cbb7;font:10px 'Share Tech Mono';letter-spacing:1px}
 .features{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.feature{background:linear-gradient(145deg,#20221e,#10110f);border:1px solid #4d4d40;padding:15px 7px;min-height:100px;text-align:center;box-shadow:inset 0 0 18px #000}.feature .ico{font-size:27px;color:#b4ad91}.feature h3{font:800 14px 'Share Tech Mono';margin:8px 0 0;color:#ddd9ca}
@@ -39,7 +40,9 @@ footer{border-top:1px solid #3c3b33;padding:19px 0;color:#898777;font:10px 'Shar
   header{height:62px}
   .brand{font-size:28px}
   .navlinks{gap:8px}
-  .navlinks .join{padding:10px 12px;font-size:12px}
+  .navlinks .join{display:none}
+  .brand small{display:none}
+  .language-picker select{font-size:11px;padding:8px 6px}
   .hero{min-height:620px}
   h1{font-family:Impact,'Arial Black',sans-serif!important;font-style:normal!important}
   h2{letter-spacing:5px!important}
@@ -52,22 +55,117 @@ footer{border-top:1px solid #3c3b33;padding:19px 0;color:#898777;font:10px 'Shar
   .community .emblem{margin:auto}
   .foot{flex-direction:column;gap:8px;text-align:center}
 }
+.language-picker{display:flex;align-items:center;gap:7px;font:12px 'Share Tech Mono';color:var(--khaki);letter-spacing:1px}
+.language-picker select{max-width:116px;padding:9px 10px;color:var(--bone);background:#10120f;border:1px solid var(--edge);font:12px 'Share Tech Mono';letter-spacing:.5px}
+.language-picker select:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 </style>
 </head>
 <body>
-<header><div class="shell nav"><a class="brand" href="#home">BSB<span>V</span><small>FIELD OPERATIONS // DAYZ</small></a><nav class="navlinks"><a href="#servers">SERVERS</a><a href="#features">FEATURES</a><a href="#maps">MAPS</a><a href="#community">COMMS</a><a class="join" href="https://discord.gg/bsbvdayz" target="_blank" rel="noopener">[ JOIN DISCORD ]</a></nav></div></header>
-<main id="home"><section class="hero"><div class="hero-inner"><div class="topline">SURVIVOR NETWORK // XBOX COMMUNITY</div><h1>BSB<span>V</span></h1><h2>DAYZ SURVIVAL ZONE</h2><p class="slogan">SURVIVE <b>///</b> SCAVENGE <b>///</b> BUILD <b>///</b> FIGHT</p><div class="hero-cta"><a class="join" href="https://discord.gg/bsbvdayz" target="_blank" rel="noopener">[ ENTER THE COMMUNITY ]</a><a class="ghost" href="#servers">VIEW SERVER INTEL ↓</a></div></div><div class="readout">FIELD STATUS: <strong>HOSTILE</strong><br>COMMS: ACTIVE<br>FACTION: BSBV</div><div class="readout right">SECTOR: LIVONIA<br>THREAT LEVEL: HIGH<br>STAY ALIVE.</div></section>
-<div class="tape">⚠ WARNING // HOSTILE SURVIVORS // TRUST NO ONE // KEEP YOUR GEAR CLOSE // ⚠</div>
-<section id="servers"><div class="shell"><div class="heading"><h2>SERVER <span>INTEL</span></h2></div><p class="intro">Choose your deployment. Join the fight, build your faction and survive alongside the BSBV community.</p><div class="servergrid">
-<article class="server"><div class="serial">DEPLOYMENT 01 // LIVONIA</div><h3>100x BSBV LIVONIA</h3><p>Maximum PvP · Open Traders · Full Kits</p><span class="tag">50 PLAYER SLOTS</span></article>
-<article class="server"><div class="serial">DEPLOYMENT 02 // CHERNARUS</div><h3>100x BSBV CHERNO</h3><p>Whitelisted · Grind Server · Custom Bases</p><span class="tag">32 PLAYER SLOTS</span></article>
-<article class="server"><div class="serial">DEPLOYMENT 03 // COMBAT</div><h3>BSBV SNIPERS</h3><p>Sharpen your aim. Prove your skill.</p><span class="tag">SNIPER DEATHMATCH</span></article>
-<article class="server"><div class="serial">DEPLOYMENT 04 // COMBAT</div><h3>BSBV M4</h3><p>Fast action. Close-quarters combat.</p><span class="tag">M4 DEATHMATCH</span></article>
+<header><div class="shell nav"><a class="brand" href="#home">BSB<span>V</span><small data-i18n="brand">FIELD OPERATIONS // DAYZ</small></a><nav class="navlinks"><a href="#servers" data-i18n="nav.servers">SERVERS</a><a href="#features" data-i18n="nav.features">FEATURES</a><a href="#maps" data-i18n="nav.maps">MAPS</a><a href="#community" data-i18n="nav.community">COMMS</a><a class="join" href="https://discord.gg/bsbvdayz" target="_blank" rel="noopener" data-i18n="nav.join">[ JOIN DISCORD ]</a><div class="language-picker"><label class="sr-only" for="language-select" data-i18n="language.label">Language</label><select id="language-select"><option value="en">English</option><option value="hu">Magyar</option></select></div></nav></div></header>
+<main id="home"><section class="hero"><div class="hero-inner"><div class="topline" data-i18n="hero.topline">SURVIVOR NETWORK // XBOX COMMUNITY</div><h1>BSB<span>V</span></h1><h2 data-i18n="hero.title">DAYZ SURVIVAL ZONE</h2><p class="slogan" data-i18n-html="hero.slogan">SURVIVE <b>///</b> SCAVENGE <b>///</b> BUILD <b>///</b> FIGHT</p><div class="hero-cta"><a class="join" href="https://discord.gg/bsbvdayz" target="_blank" rel="noopener" data-i18n="hero.join">[ ENTER THE COMMUNITY ]</a><a class="ghost" href="#servers" data-i18n="hero.serverIntel">VIEW SERVER INTEL ↓</a></div></div><div class="readout" data-i18n-html="hero.readout">FIELD STATUS: <strong>HOSTILE</strong><br>COMMS: ACTIVE<br>FACTION: BSBV</div><div class="readout right" data-i18n-html="hero.readoutRight">SECTOR: LIVONIA<br>THREAT LEVEL: HIGH<br>STAY ALIVE.</div></section>
+<div class="tape" data-i18n="warning">⚠ WARNING // HOSTILE SURVIVORS // TRUST NO ONE // KEEP YOUR GEAR CLOSE // ⚠</div>
+<section id="servers"><div class="shell"><div class="heading"><h2><span class="heading-main" data-i18n="servers.title">SERVER</span> <span data-i18n="servers.titleAccent">INTEL</span></h2></div><p class="intro" data-i18n="servers.intro">Choose your deployment. Join the fight, build your faction and survive alongside the BSBV community.</p><div class="servergrid">
+<article class="server"><div class="serial" data-i18n="server1.serial">DEPLOYMENT 01 // LIVONIA</div><h3>100x BSBV LIVONIA</h3><p data-i18n="server1.description">Maximum PvP · Open Traders · Full Kits</p><span class="tag" data-i18n="server1.slots">50 PLAYER SLOTS</span></article>
+<article class="server"><div class="serial" data-i18n="server2.serial">DEPLOYMENT 02 // CHERNARUS</div><h3>100x BSBV CHERNO</h3><p data-i18n="server2.description">Whitelisted · Grind Server · Custom Bases</p><span class="tag" data-i18n="server2.slots">32 PLAYER SLOTS</span></article>
+<article class="server"><div class="serial" data-i18n="server3.serial">DEPLOYMENT 03 // COMBAT</div><h3>BSBV SNIPERS</h3><p data-i18n="server3.description">Sharpen your aim. Prove your skill.</p><span class="tag" data-i18n="server3.tag">SNIPER DEATHMATCH</span></article>
+<article class="server"><div class="serial" data-i18n="server4.serial">DEPLOYMENT 04 // COMBAT</div><h3>BSBV M4</h3><p data-i18n="server4.description">Fast action. Close-quarters combat.</p><span class="tag" data-i18n="server4.tag">M4 DEATHMATCH</span></article>
 </div></div></section>
-<section id="features"><div class="shell"><div class="heading"><h2>FIELD <span>FEATURES</span></h2></div><div class="features">
-<article class="feature"><div class="ico">⌖</div><h3>OPEN TRADERS</h3></article><article class="feature"><div class="ico">♜</div><h3>CUSTOM BASES</h3></article><article class="feature"><div class="ico">⌂</div><h3>FREE BUILD TABLE</h3></article><article class="feature"><div class="ico">◉</div><h3>HULK BOT</h3></article><article class="feature"><div class="ico">▥</div><h3>DAYZ++ STATS</h3></article><article class="feature"><div class="ico">⌁</div><h3>FULL KITS</h3></article><article class="feature"><div class="ico">♢</div><h3>BASE PING</h3></article><article class="feature"><div class="ico">⚔</div><h3>WEEKEND RAIDS</h3></article><article class="feature"><div class="ico">♙</div><h3>FACTIONS & PVP</h3></article><article class="feature"><div class="ico">↻</div><h3>SERVER RESTARTS</h3></article>
+<section id="features"><div class="shell"><div class="heading"><h2><span class="heading-main" data-i18n="features.title">FIELD</span> <span data-i18n="features.titleAccent">FEATURES</span></h2></div><div class="features">
+<article class="feature"><div class="ico">⌖</div><h3 data-i18n="feature.traders">OPEN TRADERS</h3></article><article class="feature"><div class="ico">♜</div><h3 data-i18n="feature.bases">CUSTOM BASES</h3></article><article class="feature"><div class="ico">⌂</div><h3 data-i18n="feature.build">FREE BUILD TABLE</h3></article><article class="feature"><div class="ico">◉</div><h3>HULK BOT</h3></article><article class="feature"><div class="ico">▥</div><h3>DAYZ++ STATS</h3></article><article class="feature"><div class="ico">⌁</div><h3 data-i18n="feature.kits">FULL KITS</h3></article><article class="feature"><div class="ico">♢</div><h3 data-i18n="feature.ping">BASE PING</h3></article><article class="feature"><div class="ico">⚔</div><h3 data-i18n="feature.raids">WEEKEND RAIDS</h3></article><article class="feature"><div class="ico">♙</div><h3 data-i18n="feature.factions">FACTIONS & PVP</h3></article><article class="feature"><div class="ico">↻</div><h3 data-i18n="feature.restarts">SERVER RESTARTS</h3></article>
 </div></div></section>
 <section id="maps"><div class="shell"><div class="heading"><h2>OPERATION <span>MAPS</span></h2></div><div class="maps"><article class="map"><div><small>SECTOR 01 // FORESTS & BUNKERS</small><h3>LIVONIA</h3><p>MAIN DEPLOYMENT ZONE</p></div></article><article class="map badlands"><div><small>SECTOR 02 // NEW TERRITORY</small><h3>BADLANDS</h3><p>COMING SOON</p></div></article></div></div></section>
-<section id="community"><div class="shell community"><div class="emblem">BSBV</div><div class="community-text"><h2>ESTABLISH <span>COMMS</span></h2><p>SERVER INFO // RULES // EVENTS // SUPPORT // COMMUNITY</p></div><a class="join" href="https://discord.gg/bsbvdayz" target="_blank" rel="noopener">[ OPEN DISCORD ]</a></div></section></main>
-<footer><div class="shell foot"><span>BSBV FIELD OPERATIONS</span><span>NO SAFE ZONES. NO SECOND CHANCES.</span><span>STAY ALIVE.</span></div></footer>
+<section id="community"><div class="shell community"><div class="emblem">BSBV</div><div class="community-text"><h2 data-i18n-html="community.title">ESTABLISH <span>COMMS</span></h2><p data-i18n="community.description">SERVER INFO // RULES // EVENTS // SUPPORT // COMMUNITY</p></div><a class="join" href="https://discord.gg/bsbvdayz" target="_blank" rel="noopener" data-i18n="community.join">[ OPEN DISCORD ]</a></div></section></main>
+<footer><div class="shell foot"><span data-i18n="footer.brand">BSBV FIELD OPERATIONS</span><span data-i18n="footer.motto">NO SAFE ZONES. NO SECOND CHANCES.</span><span data-i18n="footer.last">STAY ALIVE.</span></div></footer>
+<script>
+const translations = {
+  en: {
+    siteTitle: "BSBV | DayZ Survival Zone",
+    description: "Survive, scavenge, build and fight with the BSBV DayZ Xbox community.",
+    brand: "FIELD OPERATIONS // DAYZ",
+    "nav.servers": "SERVERS", "nav.features": "FEATURES", "nav.maps": "MAPS",
+    "nav.community": "COMMS", "nav.join": "[ JOIN DISCORD ]", "language.label": "Language",
+    "hero.topline": "SURVIVOR NETWORK // XBOX COMMUNITY", "hero.title": "DAYZ SURVIVAL ZONE",
+    "hero.slogan": "SURVIVE <b>///</b> SCAVENGE <b>///</b> BUILD <b>///</b> FIGHT",
+    "hero.join": "[ ENTER THE COMMUNITY ]", "hero.serverIntel": "VIEW SERVER INTEL ↓",
+    "hero.readout": "FIELD STATUS: <strong>HOSTILE</strong><br>COMMS: ACTIVE<br>FACTION: BSBV",
+    "hero.readoutRight": "SECTOR: LIVONIA<br>THREAT LEVEL: HIGH<br>STAY ALIVE.",
+    warning: "⚠ WARNING // HOSTILE SURVIVORS // TRUST NO ONE // KEEP YOUR GEAR CLOSE // ⚠",
+    "servers.title": "SERVER", "servers.titleAccent": "INTEL",
+    "servers.intro": "Choose your deployment. Join the fight, build your faction and survive alongside the BSBV community.",
+    "server1.serial": "DEPLOYMENT 01 // LIVONIA", "server1.description": "Maximum PvP · Open Traders · Full Kits", "server1.slots": "50 PLAYER SLOTS",
+    "server2.serial": "DEPLOYMENT 02 // CHERNARUS", "server2.description": "Whitelisted · Grind Server · Custom Bases", "server2.slots": "32 PLAYER SLOTS",
+    "server3.serial": "DEPLOYMENT 03 // COMBAT", "server3.description": "Sharpen your aim. Prove your skill.", "server3.tag": "SNIPER DEATHMATCH",
+    "server4.serial": "DEPLOYMENT 04 // COMBAT", "server4.description": "Fast action. Close-quarters combat.", "server4.tag": "M4 DEATHMATCH",
+    "features.title": "FIELD", "features.titleAccent": "FEATURES",
+    "feature.traders": "OPEN TRADERS", "feature.bases": "CUSTOM BASES", "feature.build": "FREE BUILD TABLE",
+    "feature.kits": "FULL KITS", "feature.ping": "BASE PING", "feature.raids": "WEEKEND RAIDS",
+    "feature.factions": "FACTIONS & PVP", "feature.restarts": "SERVER RESTARTS",
+    "maps.title": "OPERATION <span>MAPS</span>",
+    "maps.livoniaLabel": "SECTOR 01 // FORESTS & BUNKERS", "maps.livoniaDescription": "MAIN DEPLOYMENT ZONE",
+    "maps.badlandsLabel": "SECTOR 02 // NEW TERRITORY", "maps.badlandsDescription": "COMING SOON",
+    "community.title": "ESTABLISH <span>COMMS</span>",
+    "community.description": "SERVER INFO // RULES // EVENTS // SUPPORT // COMMUNITY",
+    "community.join": "[ OPEN DISCORD ]", "footer.brand": "BSBV FIELD OPERATIONS",
+    "footer.motto": "NO SAFE ZONES. NO SECOND CHANCES.", "footer.last": "STAY ALIVE."
+  },
+  hu: {
+    siteTitle: "BSBV | DayZ Túlélőzóna",
+    description: "Túlélés, zsákmányszerzés, építkezés és harc a BSBV DayZ Xbox közösségével.",
+    brand: "TEREPMŰVELETEK // DAYZ",
+    "nav.servers": "SZERVEREK", "nav.features": "JELLEMZŐK", "nav.maps": "TÉRKÉPEK",
+    "nav.community": "KÖZÖSSÉG", "nav.join": "[ CSATLAKOZZ DISCORDON ]", "language.label": "Nyelv",
+    "hero.topline": "TÚLÉLŐI HÁLÓZAT // XBOX KÖZÖSSÉG", "hero.title": "DAYZ TÚLÉLŐZÓNA",
+    "hero.slogan": "ÉLD TÚL <b>///</b> KUTASS <b>///</b> ÉPÍTS <b>///</b> HARCOLJ",
+    "hero.join": "[ CSATLAKOZZ A KÖZÖSSÉGHEZ ]", "hero.serverIntel": "SZERVERINFÓ ↓",
+    "hero.readout": "TEREPÁLLAPOT: <strong>VESZÉLYES</strong><br>KAPCSOLAT: AKTÍV<br>FRAKCIÓ: BSBV",
+    "hero.readoutRight": "KÖRZET: LIVONIA<br>VESZÉLYSZINT: MAGAS<br>MARADJ ÉLETBEN.",
+    warning: "⚠ FIGYELEM // ELLENSÉGES TÚLÉLŐK // NE BÍZZ SENKIBEN // VIGYÁZZ A FELSZERELÉSEDRE // ⚠",
+    "servers.title": "SZERVER", "servers.titleAccent": "INFÓ",
+    "servers.intro": "Válaszd ki a bevetési zónát. Harcolj, építs frakciót, és éld túl a BSBV közösségével.",
+    "server1.serial": "BEVETÉS 01 // LIVONIA", "server1.description": "Maximális PvP · Nyitott kereskedők · Teljes felszerelés", "server1.slots": "50 FÉRŐHELY",
+    "server2.serial": "BEVETÉS 02 // CHERNARUS", "server2.description": "Engedélyhez kötött · Gyűjtögetős szerver · Egyedi bázisok", "server2.slots": "32 FÉRŐHELY",
+    "server3.serial": "BEVETÉS 03 // HARC", "server3.description": "Csiszold a célzást. Bizonyítsd a tudásod.", "server3.tag": "MESTERLÖVÉSZ DEATHMATCH",
+    "server4.serial": "BEVETÉS 04 // HARC", "server4.description": "Pörgős akció. Közelharc.", "server4.tag": "M4 DEATHMATCH",
+    "features.title": "SZERVER", "features.titleAccent": "JELLEMZŐK",
+    "feature.traders": "NYITOTT KERESKEDŐK", "feature.bases": "EGYEDI BÁZISOK", "feature.build": "INGYENES ÉPÍTŐASZTAL",
+    "feature.kits": "TELJES FELSZERELÉS", "feature.ping": "BÁZISJELZÉS", "feature.raids": "HÉTVÉGI RAIDEK",
+    "feature.factions": "FRAKCIÓK ÉS PVP", "feature.restarts": "SZERVERÚJRAINDÍTÁSOK",
+    "maps.title": "HADMŰVELETI <span>TÉRKÉPEK</span>",
+    "maps.livoniaLabel": "KÖRZET 01 // ERDŐK ÉS BUNKEREK", "maps.livoniaDescription": "FŐ BEVETÉSI TERÜLET",
+    "maps.badlandsLabel": "KÖRZET 02 // ÚJ TERÜLET", "maps.badlandsDescription": "HAMAROSAN",
+    "community.title": "LÉPJ KAPCSOLATBA <span>VELÜNK</span>",
+    "community.description": "SZERVERINFÓ // SZABÁLYOK // ESEMÉNYEK // SEGÍTSÉG // KÖZÖSSÉG",
+    "community.join": "[ DISCORD MEGNYITÁSA ]", "footer.brand": "BSBV TEREPMŰVELETEK",
+    "footer.motto": "NINCS BIZTONSÁGOS ZÓNA. NINCS MÁSODIK ESÉLY.", "footer.last": "MARADJ ÉLETBEN."
+  }
+};
+
+const languageSelect = document.querySelector("#language-select");
+
+function setLanguage(language) {
+  const text = translations[language];
+  document.documentElement.lang = language;
+  document.querySelector("#page-title").textContent = text.siteTitle;
+  document.querySelector("#page-description").content = text.description;
+  document.querySelectorAll("[data-i18n]").forEach((element) => {
+    element.textContent = text[element.dataset.i18n];
+  });
+  document.querySelectorAll("[data-i18n-html]").forEach((element) => {
+    element.innerHTML = text[element.dataset.i18nHtml];
+  });
+  document.querySelector("#maps .heading h2").innerHTML = text["maps.title"];
+  document.querySelectorAll("#maps .map small").forEach((element, index) => {
+    element.textContent = text[index === 0 ? "maps.livoniaLabel" : "maps.badlandsLabel"];
+  });
+  document.querySelectorAll("#maps .map p").forEach((element, index) => {
+    element.textContent = text[index === 0 ? "maps.livoniaDescription" : "maps.badlandsDescription"];
+  });
+  languageSelect.value = language;
+  window.localStorage.setItem("bsbv-language", language);
+}
+
+languageSelect.addEventListener("change", (event) => setLanguage(event.target.value));
+setLanguage(window.localStorage.getItem("bsbv-language") === "hu" ? "hu" : "en");
+</script>
 </body></html>
